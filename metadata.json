@@ -1,0 +1,6 @@
+{
+  "name": "Wayfare",
+  "description": "Curated travel expeditions, quiet retreats, and boutique hotel stays crafted for intentional travellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
